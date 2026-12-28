@@ -12,9 +12,9 @@ systemctl restart mysqld
 
 systemctl status mysqld
 
-username=yoursql
+username=mysql
 password=
-database=$username
+database=mysql_database
 
 if [[ -z $password ]]; then
 
