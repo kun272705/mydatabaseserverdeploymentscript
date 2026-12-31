@@ -14,7 +14,7 @@ systemctl status mysqld
 
 username=mysql
 password=
-database=mysql_database
+database=data_schema
 
 if [[ -z $password ]]; then
 
